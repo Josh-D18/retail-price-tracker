@@ -1,0 +1,22 @@
+[
+  {
+    "src": "/icons/real-time-alerts.svg",
+    "title": "Real-Time Alerts",
+    "description": "Get instant notifications the moment prices drop."
+  },
+  {
+    "src": "/icons/multi-store.svg",
+    "title": "Multi-Store Coverage",
+    "description": "Track products across 50+ stores without hopping tabs."
+  },
+  {
+    "src": "/icons/price-history.svg",
+    "title": "Price History Charts",
+    "description": "See long-term trends to know when a product is truly at its lowest."
+  },
+  {
+    "src": "/icons/custom-watchlist.svg",
+    "title": "Custom Watchlists",
+    "description": "Follow the products you love and get alerted when prices change."
+  }
+]

@@ -1,0 +1,152 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+/* Root variables — Light Mode */
+:root {
+  --color-brand: #ef4444; /* Tomato Red - Primary CTA / logo */
+  --color-brand-light: #f87171; /* lighter hover/variant */
+  --color-brand-dark: #b91c1c; /* darker hover/variant */
+
+  --color-accent: #1f2937; /* Charcoal Gray - headers / text */
+  --color-accent-light: #374151;
+  --color-accent-dark: #111827;
+
+  --color-background-light: #f9fafb; /* page background */
+  --color-background-dark: #111827; /* dark mode sections */
+
+  --color-text-primary: #111827; /* headings / main text */
+  --color-text-secondary: #6b7280; /* muted text */
+
+  --color-alert: #facc15; /* yellow for price drops / highlights */
+  --color-alert-light: #fde68a;
+  --color-alert-dark: #ca8a04;
+
+  --color-white: #ffffff; /* for dots, highlights, text on red */
+
+  --text-xs: 0.75rem; /* 12px */
+  --text-sm: 0.875rem; /* 14px */
+  --text-base: 1rem; /* 16px (body default) */
+  --text-lg: 1.125rem; /* 18px */
+  --text-xl: 1.25rem; /* 20px */
+  --text-2xl: 1.5rem; /* 24px */
+  --text-3xl: 1.875rem; /* 30px */
+  --text-4xl: 2.25rem; /* 36px */
+  --text-5xl: 3rem; /* 48px */
+  --text-6xl: 3.75rem; /* 60px */
+  --text-7xl: 4.5rem; /* 72px */
+
+  /* Line Heights */
+  --leading-tight: 1.2;
+  --leading-snug: 1.35;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+}
+
+/* Dark Mode Variables */
+.dark {
+  --color-brand: #ef4444;
+  --color-brand-light: #f87171;
+  --color-brand-dark: #b91c1c;
+
+  --color-accent: #e5e7eb; /* light gray text on dark bg */
+  --color-accent-light: #f3f4f6;
+  --color-accent-dark: #d1d5db;
+
+  --color-background-light: #1f2937; /* dark gray page bg */
+  --color-background-dark: #111827;
+
+  --color-text-primary: #f9fafb;
+  --color-text-secondary: #d1d5db;
+
+  --color-alert: #facc15;
+  --color-alert-light: #fde68a;
+  --color-alert-dark: #ca8a04;
+
+  --color-white: #ffffff;
+}
+
+/* Optional: utility shortcuts for Tailwind usage */
+.bg-brand {
+  background-color: var(--color-brand);
+}
+.text-brand {
+  color: var(--color-brand);
+}
+.bg-alert {
+  background-color: var(--color-alert);
+}
+.text-alert {
+  color: var(--color-alert);
+}
+.bg-background {
+  background-color: var(--color-background-light);
+}
+.text-primary {
+  color: var(--color-text-primary);
+}
+.text-secondary {
+  color: var(--color-text-secondary);
+}
+
+.bg-price-grid {
+  background-image: linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.08) 1%,
+      transparent 1%
+    ),
+    /* vertical stripes */
+      linear-gradient(rgba(0, 0, 0, 0.08) 1px, transparent 1px);
+  background-size: 200px 200px, 100% 100px;
+  background-repeat: repeat, repeat;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
